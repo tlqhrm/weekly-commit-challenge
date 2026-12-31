@@ -1,7 +1,7 @@
 {
   "username": "tlqhrm",
   "avatarUrl": "https://avatars.githubusercontent.com/u/85216782?u=bb6b168d27265e788e395fbed052b64e691c556c&v=4",
-  "lastUpdated": "2026-12-31T15:58:07+09:00",
+  "lastUpdated": "2027-01-01T00:31:49+09:00",
   "records": [
     {
       "id": 1,
@@ -786,7 +786,7 @@
     {
       "id": 79,
       "period": "12/28 ~ 01/03",
-      "week": "2026년 52주차",
+      "week": "2027년 52주차",
       "commits": 0,
       "status": "❌ 실패",
       "success": false,
